@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hôpital Al-Nour — Centre de Soins & Bien-être</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ══════════════════════════════════════
+     NAVIGATION
+══════════════════════════════════════ -->
+<nav id="navbar">
+  <a href="#" class="logo">
+    <div class="logo-icon">
+      <svg viewBox="0 0 100 100" width="28" height="28">
+        <ellipse cx="50" cy="25" rx="12" ry="22" fill="white"/>
+        <ellipse cx="50" cy="75" rx="12" ry="22" fill="white"/>
+        <ellipse cx="25" cy="50" rx="22" ry="12" fill="white"/>
+        <ellipse cx="75" cy="50" rx="22" ry="12" fill="white"/>
+      </svg>
+    </div>
+    <div>
+      <div class="logo-name">Hôpital Al-Nour</div>
+      <div class="logo-sub">Centre de soins & bien-être</div>
+    </div>
+  </a>
+
+  <!-- Desktop links -->
+  <ul class="nav-links">
+    <li><a href="#services"> Services</a></li>
+    <li><a href="#about"> À propos</a></li>
+    <li><a href="#medecins"> Médecins</a></li>
+    <li><a href="#horaires"> Horaires</a></li>
+    <li><a href="#contact"> Contact</a></li>
+    <li><a href="#contact" class="btn-nav-cta"> Rendez-vous</a></li>
+  </ul>
+
+  <!-- Hamburger button (mobile) -->
+  <button class="hamburger" id="hamburger" aria-label="Menu">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+</nav>
+
+<!-- Mobile menu overlay -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#services"> Services médicaux</a>
+  <a href="#about"> À propos de nous</a>
+  <a href="#medecins"> Notre équipe médicale</a>
+  <a href="#horaires"> Horaires d'ouverture</a>
+  <a href="#contact"> Nous contacter</a>
+  <a href="#contact" class="mobile-cta"> Prendre rendez-vous</a>
+</div>
+
+<!-- ══════════════════════════════════════
+     HERO
+══════════════════════════════════════ -->
+<section class="hero">
+  <div class="hero-bg">
+    <div class="hero-blob blob1"></div>
+    <div class="hero-blob blob2"></div>
+  </div>
+
+  <div class="hero-content">
+    <div class="hero-badge"><i class="fas fa-hospital"></i> Hôpital Al-Nour· Depuis 1998</div>
+    <h1>Votre santé,<br>notre <span class="gradient-text">priorité absolue</span></h1>
+    <p>Un établissement de soins moderne, bienveillant et accessible, au cœur de votre quartier. Des équipes médicales dédiées pour vous accompagner à chaque étape de votre vie.</p>
+    <div class="hero-btns">
+      <a href="#contact" class="btn-primary"> Prendre rendez-vous</a>
+      <a href="#services" class="btn-secondary">Découvrir nos services →</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat">
+        <span class="num" data-value="12000">0</span>
+        <span class="lbl">Patients traités</span>
+      </div>
+      <div class="stat">
+        <span class="num" data-value="45">0</span>
+        <span class="lbl">Médecins spécialistes</span>
+      </div>
+      <div class="stat">
+        <span class="num" data-value="25">0</span>
+        <span class="lbl">Années d'expérience</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating info cards (desktop) -->
+  <div class="hero-visual">
+    <div class="hero-card">
+      <div class="card-ico"><i class="fas fa-pills"></i></div>
+      <div class="card-info">
+        <span class="ci-title">Pharmacie interne</span>
+        <span class="ci-sub">Ouverte 7j/7</span>
+      </div>
+    </div>
+    <div class="hero-card">
+      <div class="card-ico"><i class="fas fa-stethoscope"></i></div>
+      <div class="card-info">
+        <span class="ci-title">Consultation rapide</span>
+        <span class="ci-sub">Sans longue attente</span>
+      </div>
+    </div>
+    <div class="hero-card">
+      <div class="card-ico"><i class="fas fa-ambulance"></i></div>
+      <div class="card-info">
+        <span class="ci-title">Urgences 24h/24</span>
+        <span class="ci-sub">Toujours disponibles</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     SERVICES
+══════════════════════════════════════ -->
+<section id="services">
+  <div class="text-center">
+    <div class="section-label">Nos prestations médicales</div>
+    <h2 class="section-title">Des services <span class="gradient-text">complets & accessibles</span></h2>
+    <p class="section-sub">Une gamme complète de soins médicaux et paramédicaux pour toute la famille, avec des équipements modernes.</p>
+  </div>
+
+  <div class="services-grid">
+    <div class="service-card">
+      <div class="s-icon"><i class="fas fa-heartbeat"></i></div>
+      <div class="s-title">Cardiologie</div>
+      <div class="s-desc">Suivi cardiovasculaire complet : ECG, échocardiographie, tests d'effort et consultations spécialisées pour prévenir et traiter les maladies du cœur.</div>
+      <div class="s-tag">Consultation & Urgence</div>
+    </div>
+    <div class="service-card">
+      <div class="s-icon"><i class="fas fa-brain"></i></div>
+      <div class="s-title">Neurologie</div>
+      <div class="s-desc">Prise en charge des troubles neurologiques : migraines chroniques, épilepsie, AVC, avec imagerie cérébrale de pointe et suivi personnalisé.</div>
+      <div class="s-tag">Spécialité avancée</div>
+    </div>
+    <div class="service-card">
+      <div class="s-icon"><i class="fas fa-bone"></i></div>
+      <div class="s-title">Orthopédie</div>
+      <div class="s-desc">Chirurgie osseuse, traumatologie, rhumatologie et rééducation fonctionnelle complète après intervention ou blessure sportive.</div>
+      <div class="s-tag">Chirurgie & Rééducation</div>
+    </div>
+    <div class="service-card">
+      <div class="s-icon"><i class="fas fa-baby"></i></div>
+      <div class="s-title">Pédiatrie</div>
+      <div class="s-desc">Soins spécialisés pour les enfants de la naissance à l'adolescence : vaccinations, suivi de croissance, urgences pédiatriques 24h/24.</div>
+      <div class="s-tag">0 – 17 ans</div>
+    </div>
+    <div class="service-card">
+      <div class="s-icon"><i class="fas fa-person-pregnant"></i></div>
+      <div class="s-title">Maternité & Gynécologie</div>
+      <div class="s-desc">Suivi complet de grossesse, accouchement en milieu sécurisé, soins gynécologiques et planification familiale avec une équipe dédiée.</div>
+      <div class="s-tag">Maternité & Prévention</div>
+    </div>
+    <div class="service-card">
+      <div class="s-icon"><i class="fas fa-eye"></i></div>
+      <div class="s-title">Ophtalmologie</div>
+      <div class="s-desc">Bilan complet de la vue, traitement des pathologies oculaires, chirurgie réfractive (myopie, astigmatisme) et adaptation de lentilles.</div>
+      <div class="s-tag">Yeux & Vision</div>
+    </div>
+    <div class="service-card">
+      <div class="s-icon"><i class="fas fa-tooth"></i></div>
+      <div class="s-title">Dentisterie</div>
+      <div class="s-desc">Soins dentaires complets : détartrage, traitement des caries, chirurgie orale, orthodontie pour enfants et adultes, implantologie.</div>
+      <div class="s-tag">Soins & Esthétique</div>
+    </div>
+    <div class="service-card">
+      <div class="s-icon"><i class="fas fa-flask"></i></div>
+      <div class="s-title">Laboratoire d'analyses</div>
+      <div class="s-desc">Prises de sang, bilans biologiques, analyses microbiologiques et hormonales. Résultats disponibles en ligne sous 24 heures.</div>
+      <div class="s-tag">Résultats en 24h</div>
+    </div>
+    <div class="service-card">
+      <div class="s-icon"><i class="fas fa-x-ray"></i></div>
+      <div class="s-title">Imagerie médicale</div>
+      <div class="s-desc">Radiologie numérique, échographie, scanner 256 coupes et IRM 3 Tesla. Interprétation immédiate par des radiologues expérimentés.</div>
+      <div class="s-tag">Équipements modernes</div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     À PROPOS
+══════════════════════════════════════ -->
+<section id="about">
+  <!-- Colonne gauche : visuel animé -->
+  <div class="about-visual">
+    <div class="about-main-card">
+      <h3><i class="fas fa-award"></i> Excellence médicale depuis 1998</h3>
+      <p>Notre hôpital s'engage à offrir des soins de haute qualité dans un environnement chaleureux et bienveillant, avec des protocoles conformes aux normes internationales de santé.</p>
+      <div class="certs"><i class="fas fa-check-circle"></i> Accréditation nationale &nbsp; <i class="fas fa-check-circle"></i> ISO 9001 &nbsp; <i class="fas fa-check-circle"></i> HAS certifié</div>
+    </div>
+    <div class="about-float af1">
+      <div class="float-num">98%</div>
+      <div class="float-lbl">Taux de satisfaction patients</div>
+    </div>
+    <div class="about-float af2">
+      <div class="float-num">24/7</div>
+      <div class="float-lbl">Urgences disponibles</div>
+    </div>
+  </div>
+
+  <!-- Colonne droite : texte -->
+  <div>
+    <div class="section-label">Notre engagement</div>
+    <h2 class="section-title">Pourquoi choisir<br><span class="gradient-text">l'Hôpital Al-Nour ?</span></h2>
+    <p class="section-sub">Nous combinons expertise médicale, technologies modernes et humanité pour offrir les meilleurs soins à notre communauté.</p>
+    <ul class="features-list">
+      <li>
+        <div class="feat-ico"><i class="fas fa-user-graduate"></i></div>
+        <div class="feat-body">
+          <strong>Équipe qualifiée & expérimentée</strong>
+          <span>45 médecins spécialistes formés dans les meilleures universités nationales et internationales, avec une mise à jour continue des pratiques.</span>
+        </div>
+      </li>
+      <li>
+        <div class="feat-ico"><i class="fas fa-microscope"></i></div>
+        <div class="feat-body">
+          <strong>Équipements de dernière génération</strong>
+          <span>IRM 3 Tesla, scanner 256 coupes, bloc opératoire robotisé et salle de réanimation équipée aux normes internationales.</span>
+        </div>
+      </li>
+      <li>
+        <div class="feat-ico"><i class="fas fa-credit-card"></i></div>
+        <div class="feat-body">
+          <strong>Tarifs accessibles & assurances acceptées</strong>
+          <span>Partenariat avec toutes les mutuelles et assurances. Des solutions de paiement échelonné pour chaque situation.</span>
+        </div>
+      </li>
+      <li>
+        <div class="feat-ico"><i class="fas fa-mobile-alt"></i></div>
+        <div class="feat-body">
+          <strong>Prise en charge rapide & numérique</strong>
+          <span>Rendez-vous en ligne, dossier patient numérique sécurisé et résultats d'analyses directement sur votre smartphone.</span>
+        </div>
+      </li>
+      <li>
+        <div class="feat-ico"><i class="fas fa-globe"></i></div>
+        <div class="feat-body">
+          <strong>Personnel multilingue & bienveillant</strong>
+          <span>Notre équipe parle français, arabe, wolof et anglais pour accueillir chaleureusement tous nos patients.</span>
+        </div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     MÉDECINS
+══════════════════════════════════════ -->
+<section id="medecins">
+  <div class="text-center">
+    <div class="section-label">Notre équipe médicale</div>
+    <h2 class="section-title">Des médecins <span class="gradient-text">passionnés</span><br>à votre service</h2>
+    <p class="section-sub">Des professionnels de santé dévoués, compétents et disponibles pour vous accompagner avec bienveillance.</p>
+  </div>
+
+  <div class="team-grid">
+    <div class="doctor-card">
+      <div class="doc-avatar"><img src="images/dr-omar.jpg" alt="Dr. Oumar Diallo"></div>
+      <div class="doc-info">
+        <h4>Dr. Oumar Diallo</h4>
+        <div class="doc-specialty">Cardiologue</div>
+        <div class="doc-exp">18 ans d'expérience · Chef de service</div>
+      </div>
+    </div>
+    <div class="doctor-card">
+      <div class="doc-avatar"><img src="images/dr-aminata.jpg" alt="Dr. Aminata Sarr"></div>
+      <div class="doc-info">
+        <h4>Dr. Aminata Sarr</h4>
+        <div class="doc-specialty">Pédiatre</div>
+        <div class="doc-exp">12 ans d'expérience · Urgences enfants</div>
+      </div>
+    </div>
+    <div class="doctor-card">
+      <div class="doc-avatar"><img src="images/dr-ibrahim.jpg" alt="Dr. Ibrahim Ndiaye"></div>
+      <div class="doc-info">
+        <h4>Dr. Ibrahim Ndiaye</h4>
+        <div class="doc-specialty">Chirurgien orthopédiste</div>
+        <div class="doc-exp">20 ans d'expérience · Bloc opératoire</div>
+      </div>
+    </div>
+    <div class="doctor-card">
+      <div class="doc-avatar"><img src="images/dr-fatou-ba.jpg" alt="Dr. Fatou Ba"></div>
+      <div class="doc-info">
+        <h4>Dr. Fatou Ba</h4>
+        <div class="doc-specialty">Gynécologue-Obstétricienne</div>
+        <div class="doc-exp">15 ans d'expérience · Maternité</div>
+      </div>
+    </div>
+    <div class="doctor-card">
+      <div class="doc-avatar"><img src="images/dr-mamadou-kane.jpg" alt="Dr. Mamadou Kane"></div>
+      <div class="doc-info">
+        <h4>Dr. Mamadou Kane</h4>
+        <div class="doc-specialty">Neurologue</div>
+        <div class="doc-exp">10 ans d'expérience · Unité AVC</div>
+      </div>
+    </div>
+    <div class="doctor-card">
+      <div class="doc-avatar"><img src="images/dr-khady-sow.jpg" alt="Dr. Khady Sow"></div>
+      <div class="doc-info">
+        <h4>Dr. Khady Sow</h4>
+        <div class="doc-specialty">Médecine générale</div>
+        <div class="doc-exp">8 ans d'expérience · Consultations</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     HORAIRES
+══════════════════════════════════════ -->
+<section id="horaires">
+  <div class="section-label">Planifiez votre visite</div>
+  <h2 class="section-title">Nos <span class="gradient-text">horaires</span> d'ouverture</h2>
+  <p class="section-sub">Notre personnel est disponible 6 jours sur 7. Les urgences restent ouvertes à toute heure, sans exception.</p>
+
+  <div class="hours-grid">
+    <div class="hour-card">
+      <div class="hour-day"><i class="fas fa-sun"></i> Lundi – Vendredi</div>
+      <div class="hour-time">07h00 – 21h00</div>
+    </div>
+    <div class="hour-card">
+      <div class="hour-day"><i class="fas fa-cloud-sun"></i> Samedi</div>
+      <div class="hour-time">08h00 – 18h00</div>
+    </div>
+    <div class="hour-card">
+      <div class="hour-day"><i class="fas fa-moon"></i> Dimanche</div>
+      <div class="hour-time">Urgences uniquement</div>
+    </div>
+    <div class="hour-card">
+      <div class="hour-day"><i class="fas fa-syringe"></i> Laboratoire</div>
+      <div class="hour-time">06h30 – 17h00</div>
+    </div>
+    <div class="hour-card">
+      <div class="hour-day"><i class="fas fa-x-ray"></i> Imagerie médicale</div>
+      <div class="hour-time">07h00 – 20h00</div>
+    </div>
+    <div class="hour-card">
+      <div class="hour-day"><i class="fas fa-pills"></i> Pharmacie</div>
+      <div class="hour-time">07h00 – 23h00</div>
+    </div>
+  </div>
+
+  <div class="emergency-banner">
+    <span class="pulse"><i class="fas fa-exclamation-triangle"></i></span>
+    <span>Service des urgences ouvert <strong>24h/24, 7j/7</strong> — Tél : <strong>+221 77 000 00 00</strong></span>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     CONTACT & FORMULAIRE
+══════════════════════════════════════ -->
+<section id="contact">
+  <!-- Informations de contact -->
+  <div class="contact-info">
+    <div class="section-label">Nous contacter</div>
+    <h2 class="section-title">Nous sommes là<br><span class="gradient-text">pour vous aider</span></h2>
+    <p class="section-sub">N'hésitez pas à nous contacter pour toute question ou pour prendre rendez-vous avec l'un de nos spécialistes.</p>
+    <div class="contact-items">
+      <div class="contact-item">
+        <span class="c-icon"><i class="fas fa-map-marker-alt"></i></span>
+        <div>
+          <strong>Adresse</strong>
+          <span>123 Avenue de la Santé, Quartier Médina, Dakar, Sénégal</span>
+        </div>
+      </div>
+      <div class="contact-item">
+        <span class="c-icon"><i class="fas fa-phone-alt"></i></span>
+        <div>
+          <strong>Téléphone principal</strong>
+          <span>+221 33 000 00 00 &nbsp;·&nbsp; +221 77 000 00 00</span>
+        </div>
+      </div>
+      <div class="contact-item">
+        <span class="c-icon"><i class="fas fa-envelope"></i></span>
+        <div>
+          <strong>Email</strong>
+          <span>contact@hopital-alnour.sn</span>
+        </div>
+      </div>
+      <div class="contact-item">
+        <span class="c-icon"><i class="fas fa-ambulance"></i></span>
+        <div>
+          <strong>Urgences 24h/24</strong>
+          <span>+221 77 111 22 33 — Réponse immédiate garantie</span>
+        </div>
+      </div>
+      <div class="contact-item">
+        <span class="c-icon"><i class="fas fa-parking"></i></span>
+        <div>
+          <strong>Parking gratuit sur place</strong>
+          <span>200 places, accessibles aux personnes à mobilité réduite</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Formulaire de rendez-vous -->
+  <div class="contact-form">
+    <h3><i class="fas fa-calendar-alt"></i> Prendre un rendez-vous</h3>
+    <form id="rdvForm" novalidate>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="prenom">Prénom *</label>
+          <input type="text" id="prenom" placeholder="Votre prénom">
+        </div>
+        <div class="form-group">
+          <label for="nom">Nom *</label>
+          <input type="text" id="nom" placeholder="Votre nom">
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="tel">Téléphone *</label>
+          <input type="tel" id="tel" placeholder="+221 77 xxx xx xx">
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="votre@email.com">
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="service">Service souhaité *</label>
+        <select id="service">
+          <option value="">— Choisir un service —</option>
+          <option>Médecine générale</option>
+          <option>Cardiologie</option>
+          <option>Pédiatrie</option>
+          <option>Neurologie</option>
+          <option>Orthopédie</option>
+          <option>Gynécologie / Maternité</option>
+          <option>Ophtalmologie</option>
+          <option>Dentisterie</option>
+          <option>Laboratoire d'analyses</option>
+          <option>Imagerie médicale</option>
+        </select>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="date">Date souhaitée</label>
+          <input type="date" id="date">
+        </div>
+        <div class="form-group">
+          <label for="heure">Heure préférée</label>
+          <select id="heure">
+            <option value="">— Choisir —</option>
+            <option>Matin (7h – 12h)</option>
+            <option>Après-midi (12h – 17h)</option>
+            <option>Soir (17h – 20h)</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="message">Motif de consultation</label>
+        <textarea id="message" placeholder="Décrivez brièvement votre motif de consultation..."></textarea>
+      </div>
+      <button type="submit" class="btn-submit"><i class="fas fa-paper-plane"></i> Envoyer la demande de rendez-vous</button>
+    </form>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     FOOTER
+══════════════════════════════════════ -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="logo">
+        <div class="logo-icon">
+          <svg viewBox="0 0 100 100" width="28" height="28">
+            <ellipse cx="50" cy="25" rx="12" ry="22" fill="white"/>
+            <ellipse cx="50" cy="75" rx="12" ry="22" fill="white"/>
+            <ellipse cx="25" cy="50" rx="22" ry="12" fill="white"/>
+            <ellipse cx="75" cy="50" rx="22" ry="12" fill="white"/>
+          </svg>
+        </div>
+        <div>
+          <div class="logo-name">Hôpital Al-Nour</div>
+          <div class="logo-sub">Centre de soins & bien-être</div>
+        </div>
+      </div>
+      <p>Un établissement médical moderne au cœur des parcelles Assainies, engagé pour votre santé et votre bien-être depuis 1998.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="#services">Cardiologie</a></li>
+        <li><a href="#services">Neurologie</a></li>
+        <li><a href="#services">Pédiatrie</a></li>
+        <li><a href="#services">Gynécologie</a></li>
+        <li><a href="#services">Orthopédie</a></li>
+        <li><a href="#services">Laboratoire</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Informations</h4>
+      <ul>
+        <li><a href="#about">À propos de nous</a></li>
+        <li><a href="#medecins">Notre équipe</a></li>
+        <li><a href="#about">Accréditations</a></li>
+        <li><a href="#contact">Recrutement</a></li>
+        <li><a href="#contact">Partenaires</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact rapide</h4>
+      <ul>
+        <li><a href="#contact">Prendre rendez-vous</a></li>
+        <li><a href="#horaires">Urgences 24/7</a></li>
+        <li><a href="#contact">Plan d'accès</a></li>
+        <li><a href="#contact">Téléconsultation</a></li>
+        <li><a href="#contact">FAQ</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2024 Hôpital Al-Nour. Tous droits réservés.</span>
+    <span>Fait avec <span class="accent"><i class="fas fa-heart"></i></span> pour votre sante</span>
+  </div>
+</footer>
+
+<!-- Toast notification -->
+<div class="toast" id="toast"></div>
+
+<script src="Main.js"></script>
+</body>
+</html>
